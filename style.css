@@ -1,0 +1,131 @@
+/* ===== Reset and Body ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #5b84a1;
+    font-family: 'Poppins', Arial, sans-serif;
+    color: #ffffff;
+}
+
+/* ===== Navbar ===== */
+#navbar {
+    background-color: #132440;
+    height: 60px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+}
+
+#navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+#navbar a:hover {
+    color: #ffd700;
+    transform: scale(1.1);
+}
+
+/* ===== Main Content Section ===== */
+.content {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 60px 40px;
+}
+
+/* ===== Left Side: Details ===== */
+.details {
+    width: 50%;
+    max-width: 700px;
+    min-width: 280px;
+    background-color: #1e3a5f;
+    border: 2px solid #0f223f;
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.3);
+    transition: all 0.3s ease;
+}
+
+.details:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 18px rgba(255, 255, 255, 0.4);
+}
+
+.details h1 {
+    color: #ffffff;
+    margin-bottom: 15px;
+    font-size: 28px;
+}
+
+.details p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #f2f2f2;
+}
+
+.details strong {
+    color: #ffffff; /* ✅ changed from yellow to white */
+}
+
+.details em {
+    color: #e0e0e0;
+    font-style: italic;
+}
+
+.mail {
+    color: #ffffff; /* ✅ changed to white */
+    text-decoration: underline;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+.mail:hover {
+    color: #ffd700;
+}
+
+/* ===== Right Side: Image ===== */
+.image {
+    border: 2px solid transparent;
+    margin: 50px 20px;
+    width: 25%;       
+    min-width: 200px; 
+    position: relative;
+}
+
+.image img {
+    width: 100%;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.image img:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 18px rgba(255, 255, 255, 0.4);
+}
+
+
+/* ===== Responsive Design ===== */
+@media (max-width: 900px) {
+    .content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .details, .image {
+        width: 90%;
+    }
+
+    .image {
+        margin-top: 30px;
+    }
+}
